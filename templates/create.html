@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}insert students{% endblock title %}
+
+{% block bgcolor %}lightpink{% endblock bgcolor %}
+
+{% block content %}
+<form action="" method="POST">
+    <label for="name">name:</label>
+    <input type="text" name="name" required> <br> <br>
+    <label for="family">family:</label>
+    <input type="text" name="family" required><br><br>
+    <input type="submit" value="create">
+</form>
+{% endblock content %}
